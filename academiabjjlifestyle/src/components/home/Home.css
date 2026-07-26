@@ -1,0 +1,129 @@
+.hero-container{
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    height: 90vh;
+    background-size: cover;
+    border-radius: 5px;
+}
+
+.hero-container, img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.headline{
+    padding: 1rem;
+    margin: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-grid-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+    padding: 1rem;
+    
+}
+
+.about-info, p{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.welcome-grid{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    width: 600px;
+    
+}
+
+.welcome-grid, h1, h2{
+    margin-bottom: 1rem;
+}
+
+
+
+.image-grid1{
+    background-color: aqua;
+    background-image: url('./src/assets/images/manchester/leigvagn.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 400px;
+    border-radius: 5px;
+    background-size: cover;
+}
+
+.image-grid2{
+    background-color: aqua;
+    background-image: url('./src/assets/images/manchester/LucOsv.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 400px;
+    border-radius: 5px;
+    background-size: cover;
+}
+
+.headline,
+.subtitle{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.title-container{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    
+}
+
+.info-cards{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 1rem;
+    border-radius: 5px;
+}
+
+/*Responsive Design*/
+@media screen and (max-width: 800px) {
+  .home-grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .image-grid1,
+  .image-grid2{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+  }
+
+  .about-info p{
+    font-size: 1.1rem;
+  }
+}

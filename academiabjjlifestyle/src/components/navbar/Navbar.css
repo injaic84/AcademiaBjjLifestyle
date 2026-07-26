@@ -1,0 +1,101 @@
+/*NavBar*/
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem ;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*Logo*/
+.navbar-logo {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.navbar-logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+
+/*Navigation Menu*/
+.nav-menu {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  font-size: 1.1rem;
+}
+
+.nav-menu a {
+  margin: 0;
+}
+
+.navbar-logo p {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #069636;
+  font-size: 1.5rem;
+}
+
+
+/*Navigation Links*/
+.new-btn {
+  display: inline-block;
+  position: relative;
+  color: #101010;
+  text-transform: capitalize;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.new-btn::after {
+  content: '';
+  bottom: 0;
+  position: absolute;
+  left: 0;
+  transition: all 0.3s ease;
+  width: 0;
+  height: 5px;
+  background-color: #069636;
+  border-radius: 2px;
+}
+
+.new-btn:hover::after {
+  width: 100%;
+  transform: scale(1, 1);
+}
+
+.new-btn.active::after {
+  width: 100%;
+}
+
+.login-btn a {
+  color: #069636;
+  font-size: 1.3rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 800px) {
+  .new-btn::after {
+    display: none;
+  }
+  .navbar-logo p {
+    font-size: 1.2rem;
+  }
+}

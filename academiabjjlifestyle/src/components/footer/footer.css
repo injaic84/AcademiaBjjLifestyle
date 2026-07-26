@@ -1,0 +1,134 @@
+/* Footer Container */
+.footer-container {
+  display: flex;
+  flex-direction: column;  
+  align-items: center;
+  background-color: #F6F9F6; 
+  color: #101010;
+  padding: 40px 20px 20px;
+}
+
+/* Footer Grid Styling */
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  font-weight: 600;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #edf1ed;
+  padding-bottom: 10px;
+}
+
+.footer-grid p {
+  display: flex;
+  text-align: left;
+  margin: 8px 0;
+  font-size: 0.95rem;
+  color: #101010;
+  line-height: 1.6;
+}
+
+.footer-grid h3 {
+  color: #069636; /* Accent color for links */
+  margin-bottom: 10px;
+  display: flex;
+  text-align: left;
+}
+
+/* Links Styling */
+.footer-grid a {
+  display: flex;
+  color: #101010;
+  text-decoration: none;
+  margin: 8px 0;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer-grid a:hover {
+  color: #069636;
+  text-decoration: underline;
+}
+
+/* Bottom Section (Copyright & Designer) */
+.footer-container > div {
+  text-align: left;
+  padding-top: 10px;
+  margin-top: 5px;
+}
+
+.footer-bottom {
+  margin-bottom: 2px;
+}
+.footer-designer a{
+ color: #069636;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+  .footer-container {
+    padding: 30px 15px 15px;
+  }
+
+  .footer-grid {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    gap: 2rem;
+    padding: 0 20px;
+  }
+
+  .footer-grid h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .footer-grid p,
+  .footer-grid a {
+    font-size: 1.1rem;
+  }
+
+  .footer-bottom p {
+    font-size: 1rem;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px 10px 10px;
+  }
+
+  .footer-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 10px;
+  }
+
+  .footer-grid h3 {
+    font-size: 1rem;
+    padding: 5px;
+  }
+
+  .footer-grid p,
+  .footer-grid a {
+    font-size: 0.95rem;
+    padding: 0 5px;
+  }
+
+  .footer-bottom,
+  .footer-designer {
+    font-size: 0.9rem;
+    padding: 5px;
+  }
+}
