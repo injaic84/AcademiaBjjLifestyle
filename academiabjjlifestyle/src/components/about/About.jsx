@@ -3,7 +3,7 @@ import React from 'react'
 import Grid from '@mui/material/Grid';
 import Container from '@mui/material/Container';
 //components
-import Carousel from './Carousel';
+import Carousel from './components/Carousel';
 
 //css
 import './About.css'

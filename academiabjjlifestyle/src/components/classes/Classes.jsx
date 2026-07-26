@@ -1,6 +1,6 @@
 import React from 'react'
 //components
-import TabButton from './TabButton';
+import TabButton from './components/TabButton';
 //hooks
 import { useState } from 'react';
 // Material UI
@@ -9,7 +9,7 @@ import Container from '@mui/material/Container';
 //css
 import './Classes.css'
 //js
-import { CLASS_INFO } from '../data/Data';
+import { CLASS_INFO } from './data/Data';
 
 const Classes = () => {
   const [selectedTab, setSelectedTab] = useState(); // Default to 'Beginners'

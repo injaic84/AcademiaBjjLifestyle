@@ -1,5 +1,3 @@
-//css
-import './Classes.css'
 
 export default function TabButton({ label, onSelect }) {
     return (
