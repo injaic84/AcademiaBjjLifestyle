@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { NAV_ITEMS } from '../data/Data';
+import { NAV_ITEMS } from './data/Data';
 import './Navbar.css';
 
 
