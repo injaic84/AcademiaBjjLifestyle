@@ -1,15 +1,16 @@
 import React from 'react'
 //components
 import TabButton from './components/TabButton';
+import Hero from '../../Hero'
 //hooks
 import { useState } from 'react';
-// Material UI
-import Grid from '@mui/material/Grid';
-import Container from '@mui/material/Container';
+
 //css
 import './Classes.css'
+import '../../assets/css/App.css'
 //js
 import { CLASS_INFO } from './data/Data';
+import { CLASS_HERO } from './data/Data';
 
 const Classes = () => {
   const [selectedTab, setSelectedTab] = useState(); // Default to 'Beginners'
@@ -35,54 +36,32 @@ const Classes = () => {
 
   return (
     <>
-       <div className='class-container'>
-        <h2>Our classes</h2>
-      </div>
-    <Grid className='about-grid' container spacing={2.0} alignItems="center" justifyContent="center">
-          <Grid item>
-            <img
-              src="./src/assets/images/Kids/AntSparring.jpg"
-              alt="Lucio Sergio"
-              style={{ 
-                width: 300, 
-                height: 400, 
-                objectFit: 'cover', 
-              }}
-            />
-          </Grid>
-          <Grid item>
-            <img
-              src="./src/assets/images/manchester/Aleandro.jpg"
-              alt="Lucio Sergio"
-              style={{ 
-                width: 300, 
-                height: 400, 
-                objectFit: 'cover' 
-              }}
-            />
-          </Grid>  
-          <Grid item>
-            <img
-              src="./src/assets/images/manchester/ManOsv.jpg"
-              alt="Euro Thurs"
-              style={{ 
-                width: 300, 
-                height: 400, 
-                objectFit: 'cover' 
-              }}
-            />
-          </Grid>
-      </Grid>
-<section id='tab-classes'>
-  <menu >
-    <TabButton label="Beginners" onSelect={() => handleSelect('Beginners')} />
-    <TabButton label="Advanced" onSelect={() => handleSelect('Advanced')} />
-    <TabButton label="Kids" onSelect={() => handleSelect('Kids')} />
-    <TabButton label="Ladies" onSelect={() => handleSelect('Ladies')} />
-    <TabButton label="Sparring" onSelect={() => handleSelect('Sparring')} />
-  </menu>
-  {tabContainer}
-</section>
+    <div className='class-container'>
+      <h2>Our classes</h2>
+    </div>
+    <section className='hero-grid'>
+      <ul>
+        <Hero
+        image={CLASS_HERO.Kids.src} 
+        />
+        <Hero
+        image={CLASS_HERO.Beginners.src} 
+        />
+        <Hero
+        image={CLASS_HERO.Ladies.src} 
+        />
+      </ul>
+    </section>
+    <section id='tab-classes'>
+      <menu >
+        <TabButton label="Beginners" onSelect={() => handleSelect('Beginners')} />
+        <TabButton label="Advanced" onSelect={() => handleSelect('Advanced')} />
+        <TabButton label="Kids" onSelect={() => handleSelect('Kids')} />
+        <TabButton label="Ladies" onSelect={() => handleSelect('Ladies')} />
+        <TabButton label="Sparring" onSelect={() => handleSelect('Sparring')} />
+      </menu>
+      {tabContainer}
+    </section>
     </> 
   )
 }

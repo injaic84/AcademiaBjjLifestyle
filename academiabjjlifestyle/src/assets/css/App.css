@@ -4,3 +4,27 @@
     padding: 0 2rem;
     
 }*/
+
+/*HERO*/
+.hero-grid {
+  align-items: center;
+  justify-self: center;
+  margin-bottom: 50px;
+}
+
+
+.hero-grid ul{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) ;
+  column-gap: 25px;
+  list-style: none;
+  padding: 0;
+}
+
+.hero-grid li{
+  width: 350px;
+  height: 400px;
+  border-radius: 5px;
+}
+
+

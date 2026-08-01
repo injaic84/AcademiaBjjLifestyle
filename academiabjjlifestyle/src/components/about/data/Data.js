@@ -1,3 +1,20 @@
+import lucioSergio from '../../../assets/Images/Competitions/LucioSergio.jpg'
+import triangle from '../../../assets/Images/lucio/Triangle.jpg'
+import euro from '../../../assets/Images/lucio/Euro-Thurs-02.jpg'
+
+export const HERO = {
+    lucio: {
+        src:lucioSergio
+    },
+    submission: {
+        src: triangle
+    },
+    competition: {
+        src:euro
+    },
+}
+
+
 export const IMAGES = [
     {
         id: 1,
@@ -26,5 +43,39 @@ export const IMAGES = [
         alt: "Rob Car",
         caption: "Rob Carr",
         description: "Rob Carr is our lead instructor based in Southport."
-    }
+    },
+    {
+        id: 4,
+        src: "./src/assets/images/StaffSouthport/RobCarr.jpg",
+        alt: "Rob Car",
+        caption: "Rob Carr",
+        description: "Rob Carr is our lead instructor based in Southport."
+    },
+    {
+        id: 4,
+        src: "./src/assets/images/StaffSouthport/RobCarr.jpg",
+        alt: "Rob Car",
+        caption: "Rob Carr",
+        description: "Rob Carr is our lead instructor based in Southport."
+    },
+    {
+        id: 4,
+        src: "./src/assets/images/StaffSouthport/RobCarr.jpg",
+        alt: "Rob Car",
+        caption: "Rob Carr",
+        description: "Rob Carr is our lead instructor based in Southport."
+    },
+    {
+        id: 4,
+        src: "./src/assets/images/StaffSouthport/RobCarr.jpg",
+        alt: "Rob Car",
+        caption: "Rob Carr",
+        description: "Rob Carr is our lead instructor based in Southport."
+    },
 ];
+
+export const BIO = {
+    info: {
+        profile: 'A 3rd degree Black Belt with lineage from the renowned Gracie Barra Freguesia in Brazil. Training is led by Professor Joelson Souza, known for his technical expertise and passion for teaching students of all levels.'
+    }
+}

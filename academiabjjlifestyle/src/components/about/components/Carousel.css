@@ -1,3 +1,9 @@
+.carousel-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    overflow: hidden;      /* clips everything outside the current slide */
+    border-radius: 5px;
+}
 .team-slider-wrapper{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -7,6 +13,19 @@
     height: 500px;
     border-radius: 5px;
 }
+
+.team-slider-wrapper {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.team-page {
+    flex: 0 0 100%;       /* each page (group of 4) takes the full visible width */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
 .team-card img{
   object-fit: cover;
   width: 250px;

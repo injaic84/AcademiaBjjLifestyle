@@ -1,3 +1,20 @@
+import anthony from '../../../assets/Images/Kids/AntSparring.jpg'
+import aleandro from '../../../assets/Images/manchester/Aleandro.jpg'
+import manosv from '../../../assets/Images/manchester/ManOsv.jpg'
+
+export const CLASS_HERO = {
+    Kids: {
+        src: anthony
+    },
+    Beginners: {
+        src: aleandro
+    },
+    Ladies: {
+        src:manosv
+    }
+}
+
+
 export const CLASS_INFO = {
     Beginners: {
         name: 'Beginners',
@@ -5,26 +22,11 @@ export const CLASS_INFO = {
         instructor: ['Professor Lucio Sergio',
              ' & Coach Paulo Diogo'
             ],
-        timetable: [
-            { day: 'Monday',    time: '6:00 PM - 7:30 PM' },
-            { day: 'Tuesday',   time: ['Morning: 10:00 AM - 11:30 AM',' Evening:  6:00 PM - 7:30 PM'] },
-            { day: 'Wednesday', time: '6:00 PM - 7:30 PM' },
-            { day: 'Thursday',  time: ['10:00 AM - 11:30 AM', '6:00 PM - 7:30 PM'] },
-            { day: 'Saturday',  time: '11:00 AM - 12:30 PM' },
-        ],
     },
     Advanced: {
         name: 'Advanced',
         description: 'This class is for students who have a solid understanding of BJJ fundamentals and are ready to advance their skills. It covers more complex techniques, sparring scenarios, and competitive strategies.',
         instructor: 'Professor Lucio Sergio',
-        timetable: [
-            { day: 'Monday',    time: '6:00 PM - 7:30 PM' },
-            { day: 'Tuesday',   time: ['10:00 AM - 11:30 AM',  ' / 6:00 PM - 7:30 PM'] },
-            { day: 'Wednesday', time: '6:00 PM - 7:30 PM' },
-            { day: 'Thursday',  time: ['10:00 AM - 11:30 AM',  ' / 6:00 PM - 7:30 PM'] },
-            { day: 'Friday',    time: '' },
-            { day: 'Saturday',  time: '11:00 AM - 12:30 PM' },
-        ],
     },
     Kids: {
         name: 'Kids',
@@ -32,14 +34,6 @@ export const CLASS_INFO = {
         instructor: ['Professor Lucio Sergio',
              ' & Coach Paulo Diogo'
             ],
-        timetable: [
-            { day: 'Monday',    time: [''] },
-            { day: 'Tuesday',   time: ['5:00 PM - 6:00 PM'] },
-            { day: 'Wednesday', time: [''] },
-            { day: 'Thursday',  time: ['5:00 PM - 6:00 PM'] },
-            { day: 'Friday',    time: [''] },
-            { day: 'Saturday',  time: '10:00 AM - 11:00 PM' },
-        ],
     },
     Ladies: {
         name: 'Ladies',
@@ -48,26 +42,10 @@ export const CLASS_INFO = {
             'Professor Lucio Sergio',
             ' & Coach Paulo Diogo'
         ],
-        timetable: [
-            { day: 'Monday',    time: [''] },
-            { day: 'Tuesday',   time: [''] },
-            { day: 'Wednesday', time: [''] },
-            { day: 'Thursday',  time: [''] },
-            { day: 'Friday',    time: ['5:00 PM - 6:00 PM'] },
-            { day: 'Saturday',  time: '09:00 AM - 10:00 PM' },
-        ],
     },
     Sparring: {
         name: 'Sparring',
         description: 'This class is focused on live sparring sessions, allowing students to apply techniques in a controlled environment. It emphasizes practical application, timing, and strategy.',
         instructor: 'Professor Lucio Sergio',
-        timetable: [  
-            { day: 'Monday',    time: [''] },
-            { day: 'Tuesday',   time: ['4:00 PM - 5:00 PM'] },
-            { day: 'Wednesday', time: [''] },
-            { day: 'Thursday',  time: ['4:00 PM - 5:00 PM'] },
-            { day: 'Friday',    time: [''] },
-            { day: 'Saturday',  time: '' },
-        ],
     }
 }
