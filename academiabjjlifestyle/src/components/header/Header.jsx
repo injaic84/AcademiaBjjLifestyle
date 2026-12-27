@@ -1,13 +1,10 @@
-import './header.css'
-import Navbar from '../navbar/Navbar'
+import Navbar from "../navbar/Navbar.jsx";
+import "./Header.css";
 
+const Header = () => (
+  <header>
+    <Navbar />
+  </header>
+);
 
-const Header = () => {
-  return (
-      <header>
-        <Navbar />        
-      </header>
-  )
-}
-
-export default Header
+export default Header;

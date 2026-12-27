@@ -1,47 +1,34 @@
-*{
-    margin: 0;
-    padding : 0;
-    font-family: "Rubik";
-    box-sizing: border-box;
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap");
+
+:root {
+  --color-brand: #057a2d;
+  --color-text: #101010;
+  --color-bg: #edf1ed;
+  --color-surface: #fff;
+  --color-surface-alt: #f6f9f6;
+  --color-border: #dce5dc;
+  --font-body: "Rubik", system-ui, sans-serif;
+  --container-max: 1200px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --radius-sm: 5px;
+  --radius-md: 10px;
+  --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.1);
+  --transition: 0.3s ease;
 }
 
-body{
-    background-color: #edf1ed;
-    color:#101010;
-}
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); line-height: 1.6; }
+button, input, textarea, select { font: inherit; color: inherit; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+p a { text-decoration: underline; }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: clamp(2rem, 5vw, 2.5rem); }
+h2 { font-size: clamp(1.5rem, 4vw, 1.8rem); }
+img { display: block; max-width: 100%; height: auto; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
 
-ul{
-    list-style: none;
-}
-
-a{
-    text-decoration: none;
-    transition: 0.3s;
-    color: #101010;
-}
-
-a:hover{
-    opacity: 1;
-}
-
-p{
-   color:#101010;
-   font-size: 1rem;
-   line-height: 1.6;
-}
-
-h1{
-    font-size: 2.5rem;
-    color: #101010;
-}
-
-h2{
-    font-size: 1.8rem;
-    color: #101010;
-}
-
-h3{
-    font-size: 1.25rem;
-    color: #101010;
-}
-
+.container, .page-header { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--gutter); }
+.page-header { margin-block: 2rem; text-align: center; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
