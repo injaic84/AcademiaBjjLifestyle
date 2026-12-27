@@ -1,74 +1,12 @@
-.affiliation-container {
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-  align-items: center;
-  max-width: 1200px;
-  margin: 0 auto;
-  margin-top: 30px;
-  margin-bottom: 80px;
-}
+.affiliations { margin-bottom: 4rem; }
+.gym-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 450px), 1fr)); gap: 2rem; }
+.gym-card { overflow: hidden; background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-md); transition: transform var(--transition); }
+.gym-card:hover { transform: scale(1.03); }
+.gym-card a { display: block; }
+.gym-card a:focus-visible { outline-offset: -4px; }
+.gym-card img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.gym-card figcaption { padding: 1rem; font-size: 1.2rem; text-align: center; }
 
-.affiliation-container h2 {
-  margin-bottom: 20px;
-}
-
-.gym-grid{
- display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 2rem;
-  max-width: 1200px;
-  margin: 0 auto;
-  height: 500px;
-  border-radius: 5px;
-  margin: 20px 0 20px 0;
-
-}
-
-
-.gym-card a{
-    cursor: pointer;
-    text-decoration: none;
-   
-}
-
-.gym-card img{
-    object-fit: cover;
-    width: 500px;
-    height: 500px;
-}
-
-.gym-card:hover{
-    transform: scale(1.05);
-    transition: 0.3s;
-} 
-
-.gym-card figcaption{
-    text-align: center;
-    font-size: 1.2rem;
-    color: #101010;
-    margin: 10px;
-    border: none;
-}
-
-/* Responsive Design */
-@media (max-width: 800px) {
-  .gym-grid {
-    grid-template-columns: 1fr;
-    height: auto;
-    width: 100%;
-    padding: 0 20px;
-    gap: 4rem;
-
-  }
-
-  .gym-card img {
-    width: 100%;
-    height: auto;
-    
-  }
-
-  .affiliation-container h2 {
-    font-size: 2rem;
-  }
+@media (prefers-reduced-motion: reduce) {
+  .gym-card, .gym-card:hover { transition: none; transform: none; }
 }

@@ -1,0 +1,15 @@
+.carousel { max-width: var(--container-max); margin: 1.25rem auto 0; }
+.carousel-viewport { overflow: hidden; }
+.team-slider-wrapper { display: flex; transition: transform 0.4s ease; }
+.team-page { flex: 0 0 100%; display: grid; grid-template-columns: repeat(var(--per-page, 4), minmax(0, 1fr)); align-items: start; gap: 20px; }
+.team-card img { width: 100%; aspect-ratio: 5 / 8; object-fit: cover; border-radius: var(--radius-sm); }
+.team-card figcaption { display: flex; flex-direction: column; gap: 0.25rem; margin: 0.75rem 0.5rem; text-align: center; }
+.carousel-controls { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1rem; }
+.carousel-arrow { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-brand); color: #fff; cursor: pointer; }
+.carousel-dots { display: flex; gap: 0.25rem; }
+.dot { width: 24px; height: 24px; padding: 6px; border: 0; border-radius: 50%; background: #7d8d7d content-box; cursor: pointer; }
+.dot.active { background: var(--color-brand) content-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  .team-slider-wrapper { transition: none; }
+}
